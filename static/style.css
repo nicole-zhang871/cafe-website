@@ -1,0 +1,93 @@
+
+/* Overall page */
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background-color: #efe3d1;
+    font-family: Georgia, serif;
+    color: #57493e;
+}
+
+/* Hero section */
+.hero {
+    min-height: 65vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+/* Hero content */
+.hero-content {
+    max-width: 650px;
+}
+
+/* Main heading */
+.hero h1 {
+    font-size: 55px;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+/* Description */
+.hero p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+/* Hero button */
+.hero .btn {
+    background-color: #72533E;
+    border: none;
+    color: #efe3d1;
+    padding: 12px 28px;
+    border-radius: 5px;
+}
+
+/* Button hover effect */
+.hero .btn:hover {
+    background-color: #49382C;
+}
+
+
+/* Navigation bar */
+.navbar {
+    background-color: #F4EEE5;
+    padding: 20px 50px;
+
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar .container-fluid {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar-brand {
+    color: #49382C;
+    font-size: 25px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.navbar-links {
+    display: flex;
+    gap: 35px;
+}
+
+.navbar-links a {
+    color: #72533E;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.navbar-links a:hover {
+    color: #302820;
+}

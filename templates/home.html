@@ -1,34 +1,55 @@
+
 <!doctype html>
 <html lang="en">
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Home</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-B/GM4XqrwHnWXNOWMbloTmrYXZg10cakYGmpfsR/bbzQ6JAJI4ihuyADKLnBgrCe" crossorigin="anonymous">
+    <title>Espresso Lab</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- My CSS -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
   </head>
+
   <body>
-    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+    <!-- Navigation Bar -->
+  <nav class="navbar">
       <div class="container-fluid">
-        <a class="navbar-brand" href="#">My Cafe</a>
-        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-          <span class="navbar-toggler-icon"></span>
-        </button>
-        <div class="collapse navbar-collapse" id="navbarNav">
-          <ul class="navbar-nav">
-            <li class="nav-item">
-              <a class="nav-link active" aria-current="page" href="{{url_for('home')}}">Home</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="{{url_for('menu')}}">Menu</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="{{url_for('contact')}}">Contact</a>
-            </li>
-          </ul>
-        </div>
+          <a class="navbar-brand" href="#home">Espresso Lab</a>
+          <div class="navbar-links">
+              <a href="#home">Home</a>
+              <a href="#menu">Menu</a>
+              <a href="#contact">Contact</a>
+          </div>
       </div>
-    </nav>
-    <h1>This is the home page!</h1>
-    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/js/bootstrap.bundle.min.js" integrity="sha384-1a/pXj49ZQ1aHEmrJ+gMw1otqoVsYwlEnlD8mIfY2TV03r20Y0CN7uqx1tQogjPL" crossorigin="anonymous"></script>
+  </nav>
+
+    <!-- Home / Hero Section -->
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <h1>Welcome to My Cafe!</h1>
+        <p>Discover our delicious menu and cozy atmosphere.</p>
+        <a href="#menu" class="btn btn-primary">View Menu</a>
+      </div>
+    </section>
+
+
+    <!-- Menu Section -->
+    <section id="menu">
+      <h1>Our Menu</h1>
+      <p>Discover our selection of delicious food and drinks.</p>
+      <!-- Add your menu items here later -->
+    </section>
+
+
+    <!-- Contact Section -->
+    <section id="contact">
+      <h1>Contact Us</h1>
+      <p>We would love to hear from you!</p>
+      <!-- Add your contact information here later -->
+    </section>
+
+    <!-- Bootstrap JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/js/bootstrap.bundle.min.js"></script>
   </body>
-</html> 
+</html>
