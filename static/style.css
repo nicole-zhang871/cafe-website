@@ -269,102 +269,11 @@ body {
     color: #A47755;
 }
 
-
-/* =========================
-   CONTACT SECTION
-========================= */
-
-.contact-section {
-    padding: 100px 20px;
-    text-align: center;
-    background-color: #49382C;
-    color: #F5F0E8;
-}
-
-.contact-section h1 {
-    font-size: 40px;
-    font-weight: normal;
-}
-
-.contact-section p {
-    color: #D9C6B2;
-    line-height: 1.8;
-}
-
-
-/* =========================
-   RESPONSIVE DESIGN
-========================= */
-
-@media (max-width: 768px) {
-
-    .navbar {
-        padding: 18px 5%;
-    }
-
-    .navbar-links {
-        gap: 15px;
-    }
-
-    .navbar-brand {
-        font-size: 21px;
-    }
-
-    .navbar-links a {
-        font-size: 13px;
-    }
-
-    .hero h1 {
-        font-size: 38px;
-    }
-
-    .preview-content h1,
-    .menu-header h1 {
-        font-size: 34px;
-    }
-
-    .cafe-gallery {
-        grid-template-columns: 1fr;
-    }
-
-    .menu-grid {
-        grid-template-columns: repeat(2, 1fr);
-        gap: 15px;
-    }
-
-    .menu-image-placeholder {
-        height: 150px;
-    }
-}
-
-@media (max-width: 480px) {
-
-    .navbar {
-        padding: 15px;
-    }
-
-    .navbar-links {
-        gap: 10px;
-    }
-
-    .navbar-brand {
-        font-size: 18px;
-    }
-
-    .navbar-links a {
-        font-size: 12px;
-    }
-
-    .menu-grid {
-        grid-template-columns: 1fr;
-    }
-}
-
 /* Contact Section */
-
 .contact-section {
     padding: 80px 10%;
     text-align: center;
+    background-color: #F5F0E8;
 }
 
 .contact-heading h2 {
@@ -418,7 +327,7 @@ body {
 .social-section {
     padding: 60px 10%;
     text-align: center;
-    background-color: #e6d7c4;
+    background-color: #EDE2D3;
 }
 
 .social-heading h2 {
@@ -447,9 +356,7 @@ body {
     font-size: 16px;
 }
 
-
 /* Responsive Design */
-
 @media (max-width: 768px) {
 
     .location-container {
