@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Coffeeholic</title>
+    <!-- Connect CSS file -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#home">Coffeeholic</a>
+            <div class="navbar-links">
+                <a href="#home">Home</a>
+                <div class="nav-dropdown">
+                    <a href="#menu" class="menu-link">Menu</a>
+                    <div class="dropdown-content">
+                        <a href="#coffee-matcha">Coffee & Matcha</a>
+                        <a href="#smoothies">Smoothies</a>
+                        <a href="#baked-goods">Baked Goods</a>
+                    </div>
+                </div>
+                <a href="#contact">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Website Sections -->
+    {% include 'home.html' %}
+    {% include 'menu.html' %}
+    {% include 'contact.html' %}
+</body>
+</html>

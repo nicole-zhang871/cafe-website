@@ -1,70 +1,39 @@
 
-/* Overall page */
+/* =========================
+   GENERAL STYLING
+========================= */
+
+* {
+    box-sizing: border-box;
+}
+
 html {
     scroll-behavior: smooth;
+    scroll-padding-top: 90px;
 }
 
 body {
     margin: 0;
-    background-color: #efe3d1;
+    background-color: #F5F0E8;
+    color: #49382C;
     font-family: Georgia, serif;
-    color: #57493e;
-}
-
-/* Hero section */
-.hero {
-    min-height: 65vh;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    text-align: center;
-    padding: 40px 20px;
-}
-
-/* Hero content */
-.hero-content {
-    max-width: 650px;
-}
-
-/* Main heading */
-.hero h1 {
-    font-size: 55px;
-    margin-bottom: 20px;
-    font-weight: bold;
-}
-
-/* Description */
-.hero p {
-    font-size: 18px;
-    margin-bottom: 30px;
-}
-
-/* Hero button */
-.hero .btn {
-    background-color: #72533E;
-    border: none;
-    color: #efe3d1;
-    padding: 12px 28px;
-    border-radius: 5px;
-}
-
-/* Button hover effect */
-.hero .btn:hover {
-    background-color: #49382C;
 }
 
 
-/* Navigation bar */
+/* =========================
+   NAVIGATION BAR
+========================= */
+
 .navbar {
-    background-color: #F4EEE5;
-    padding: 20px 50px;
-
+    background-color: #F5F0E8;
+    padding: 22px 8%;
     position: sticky;
     top: 0;
     z-index: 1000;
+    border-bottom: 1px solid #E5D9CA;
 }
 
-.navbar .container-fluid {
+.container-fluid {
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -72,22 +41,321 @@ body {
 
 .navbar-brand {
     color: #49382C;
-    font-size: 25px;
+    font-size: 27px;
     font-weight: bold;
     text-decoration: none;
+    letter-spacing: 1px;
 }
 
 .navbar-links {
     display: flex;
+    align-items: center;
     gap: 35px;
 }
 
 .navbar-links a {
     color: #72533E;
     text-decoration: none;
-    font-size: 16px;
+    font-size: 15px;
+    transition: color 0.3s;
 }
 
 .navbar-links a:hover {
-    color: #302820;
+    color: #B17A50;
+}
+
+
+/* =========================
+   MENU DROPDOWN
+========================= */
+
+.nav-dropdown {
+    position: relative;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: -15px;
+    background-color: #FFFCF7;
+    min-width: 175px;
+    padding: 10px 0;
+    box-shadow: 0 5px 15px rgba(73, 56, 44, 0.12);
+    border-radius: 5px;
+}
+
+.dropdown-content a {
+    display: block;
+    padding: 12px 16px;
+    white-space: nowrap;
+}
+
+.dropdown-content a:hover {
+    background-color: #F0E5D8;
+}
+
+.nav-dropdown:hover .dropdown-content {
+    display: block;
+}
+
+
+/* =========================
+   HOME / HERO SECTION
+========================= */
+
+.hero {
+    min-height: 75vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 60px 20px;
+    background-color: #EDE2D3;
+}
+
+.hero-content {
+    max-width: 750px;
+}
+
+.hero-label,
+.section-label {
+    font-size: 12px;
+    letter-spacing: 3px;
+    color: #A47755;
+    font-weight: bold;
+}
+
+.hero h1 {
+    font-size: 58px;
+    line-height: 1.2;
+    margin: 25px 0;
+    font-weight: normal;
+}
+
+.hero p {
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+
+/* =========================
+   CAFE PREVIEW SECTION
+========================= */
+
+.cafe-preview {
+    padding: 100px 8%;
+    text-align: center;
+}
+
+.preview-content {
+    max-width: 1000px;
+    margin: auto;
+}
+
+.preview-content h1 {
+    font-size: 40px;
+    font-weight: normal;
+    margin: 20px 0;
+}
+
+.preview-content > p:not(.section-label):not(.gallery-caption) {
+    max-width: 650px;
+    margin: 0 auto;
+    line-height: 1.8;
+    color: #79695C;
+}
+
+.cafe-gallery {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    margin-top: 45px;
+}
+
+.cafe-image-placeholder {
+    height: 280px;
+    background-color: #E5D8C8;
+    border-radius: 4px;
+}
+
+.gallery-caption {
+    margin-top: 25px;
+    color: #927B68;
+    font-size: 14px;
+    font-style: italic;
+}
+
+
+/* =========================
+   MENU SECTION
+========================= */
+
+.menu-section {
+    padding: 100px 8%;
+    background-color: #EFE6DA;
+}
+
+.menu-header {
+    text-align: center;
+    margin-bottom: 80px;
+}
+
+.menu-header h1 {
+    font-size: 48px;
+    font-weight: normal;
+    margin: 20px 0;
+}
+
+.menu-header > p:last-child {
+    color: #79695C;
+    line-height: 1.7;
+}
+
+.menu-category {
+    max-width: 1100px;
+    margin: 0 auto 85px;
+    scroll-margin-top: 100px;
+}
+
+.category-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.category-heading h2 {
+    font-size: 30px;
+    font-weight: normal;
+}
+
+.category-heading p {
+    color: #927B68;
+    font-size: 14px;
+}
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.menu-item {
+    text-align: center;
+    background-color: #FFFCF7;
+    padding: 15px 15px 22px;
+    border-radius: 5px;
+    transition: transform 0.3s;
+}
+
+.menu-item:hover {
+    transform: translateY(-5px);
+}
+
+.menu-image-placeholder {
+    width: 100%;
+    height: 190px;
+    background-color: #E9DED0;
+    border-radius: 3px;
+}
+
+.menu-item h3 {
+    font-size: 18px;
+    font-weight: normal;
+    margin: 18px 0 8px;
+}
+
+.menu-price {
+    font-size: 14px;
+    color: #A47755;
+}
+
+
+/* =========================
+   CONTACT SECTION
+========================= */
+
+.contact-section {
+    padding: 100px 20px;
+    text-align: center;
+    background-color: #49382C;
+    color: #F5F0E8;
+}
+
+.contact-section h1 {
+    font-size: 40px;
+    font-weight: normal;
+}
+
+.contact-section p {
+    color: #D9C6B2;
+    line-height: 1.8;
+}
+
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        padding: 18px 5%;
+    }
+
+    .navbar-links {
+        gap: 15px;
+    }
+
+    .navbar-brand {
+        font-size: 21px;
+    }
+
+    .navbar-links a {
+        font-size: 13px;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .preview-content h1,
+    .menu-header h1 {
+        font-size: 34px;
+    }
+
+    .cafe-gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .menu-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+
+    .menu-image-placeholder {
+        height: 150px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .navbar {
+        padding: 15px;
+    }
+
+    .navbar-links {
+        gap: 10px;
+    }
+
+    .navbar-brand {
+        font-size: 18px;
+    }
+
+    .navbar-links a {
+        font-size: 12px;
+    }
+
+    .menu-grid {
+        grid-template-columns: 1fr;
+    }
 }
