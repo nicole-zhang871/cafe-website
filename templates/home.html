@@ -1,7 +1,4 @@
-<!-- =========================
-     HOME / HERO SECTION
-========================= -->
-
+<!--HOME / HERO SECTION-->
 <section class="hero" id="home">
     <div class="hero-content">
         <p class="hero-label">WELCOME TO COFFEEHOLIC</p>
@@ -15,10 +12,7 @@
     </div>
 </section>
 
-<!-- =========================
-     CAFE PREVIEW SECTION
-========================= -->
-
+<!--CAFE PREVIEW SECTION-->
 <section class="cafe-preview" id="cafe">
     <div class="preview-content">
         <p class="section-label">OUR SPACE</p>
@@ -31,11 +25,11 @@
         </p>
         <!-- Cafe pictures will go here -->
         <div class="cafe-gallery">
-            <div class="cafe-image-placeholder">
-                <!-- Add cafe image here later -->
+            <div class="cafe-image">
+                <img src="{{ url_for('static', filename='images/cafe exterior.png') }}" alt="Cafe exterior">
             </div>
-            <div class="cafe-image-placeholder">
-                <!-- Add cafe image here later -->
+            <div class="cafe-image">
+                <img src="{{ url_for('static', filename='images/cafe interior.png') }}" alt="Cafe interior">
             </div>
         </div>
         <p class="gallery-caption">

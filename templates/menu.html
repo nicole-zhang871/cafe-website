@@ -1,18 +1,13 @@
-<!-- =========================
-     MENU SECTION
-========================= -->
+<div class="menu-header">
+    <p class="section-label">MADE WITH LOVE</p>
+    <h1>Our Menu</h1>
+    <p>
+        Freshly prepared drinks and treats
+        for every kind of coffee lover.
+    </p>
+</div>
 
 <section class="menu-section" id="menu">
-    <div class="menu-header">
-        <p class="section-label">MADE WITH LOVE</p>
-        <h1>Our Menu</h1>
-        <p>
-            Freshly prepared drinks and treats
-            for every kind of coffee lover.
-        </p>
-    </div>
-
-
     <!-- COFFEE & MATCHA -->
     <div class="menu-category" id="coffee-matcha">
         <div class="category-heading">
@@ -22,39 +17,51 @@
         <div class="menu-grid">
 
             <div class="menu-item">
-                <div class="menu-image-placeholder"></div>
+                <div class="menu-image">
+                    <img src="{{ url_for('static', filename='images/Latte.png') }}" alt="Latte">
+                </div>
                 <h3>Latte</h3>
-                <p class="menu-price">Add price</p>
+                <p class="menu-price">$3.00</p>
             </div>
 
             <div class="menu-item">
-                <div class="menu-image-placeholder"></div>
+                <div class="menu-image">
+                    <img src="{{ url_for('static', filename='images/Cappuccino.png') }}" alt="Cappuccino">
+                </div>
                 <h3>Cappuccino</h3>
-                <p class="menu-price">Add price</p>
+                <p class="menu-price">$3.00</p>
             </div>
 
             <div class="menu-item">
-                <div class="menu-image-placeholder"></div>
+                <div class="menu-image">
+                    <img src="{{ url_for('static', filename='images/Americano.png') }}" alt="Americano">
+                </div>
                 <h3>Americano</h3>
-                <p class="menu-price">Add price</p>
+                <p class="menu-price">$3.00</p>
             </div>
 
             <div class="menu-item">
-                <div class="menu-image-placeholder"></div>
+                <div class="menu-image">
+                    <img src="{{ url_for('static', filename='images/Flat White.png') }}" alt="Flat White">
+                </div>
                 <h3>Flat White</h3>
-                <p class="menu-price">Add price</p>
+                <p class="menu-price">$3.00</p>
             </div>
 
             <div class="menu-item">
-                <div class="menu-image-placeholder"></div>
+                <div class="menu-image">
+                    <img src="{{ url_for('static', filename='images/matcha latte.png') }}" alt="Matcha Latte">
+                </div>
                 <h3>Matcha Latte</h3>
-                <p class="menu-price">Add price</p>
+                <p class="menu-price">$4.00</p>
             </div>
 
             <div class="menu-item">
-                <div class="menu-image-placeholder"></div>
+                <div class="menu-image">
+                    <img src="{{ url_for('static', filename='images/coconut matcha.png') }}" alt="Coconut Matcha">
+                </div>
                 <h3>Matcha Coconut</h3>
-                <p class="menu-price">Add price</p>
+                <p class="menu-price">$4.00</p>
             </div>
         </div>
     </div>
@@ -69,27 +76,35 @@
         <div class="menu-grid">
 
             <div class="menu-item">
-                <div class="menu-image-placeholder"></div>
+                <div class="menu-image">
+                    <img src="{{ url_for('static', filename='images/strawberry and banana smoothie.png') }}" alt="Strawberry & Banana">
+                </div>
                 <h3>Strawberry & Banana</h3>
-                <p class="menu-price">Add price</p>
+                <p class="menu-price">$4.00</p>
             </div>
 
             <div class="menu-item">
-                <div class="menu-image-placeholder"></div>
+                <div class="menu-image">
+                    <img src="{{ url_for('static', filename='images/all berry smoothie.png') }}" alt="All-Berry Smoothie">
+                </div>
                 <h3>All-Berry Smoothie</h3>
-                <p class="menu-price">Add price</p>
+                <p class="menu-price">$4.00</p>
             </div>
 
             <div class="menu-item">
-                <div class="menu-image-placeholder"></div>
+                <div class="menu-image">
+                    <img src="{{ url_for('static', filename='images/spinach and carrot smoothie.png') }}" alt="Spinach & Carrot">
+                </div>
                 <h3>Spinach & Carrot</h3>
-                <p class="menu-price">Add price</p>
+                <p class="menu-price">$4.00</p>
             </div>
 
             <div class="menu-item">
-                <div class="menu-image-placeholder"></div>
+                <div class="menu-image">
+                    <img src="{{ url_for('static', filename='images/chocolate banana smoothie.png') }}" alt="Chocolate Banana">
+                </div>
                 <h3>Chocolate Banana</h3>
-                <p class="menu-price">Add price</p>
+                <p class="menu-price">$4.00</p>
             </div>
         </div>
     </div>
@@ -104,33 +119,43 @@
         <div class="menu-grid">
 
             <div class="menu-item">
-                <div class="menu-image-placeholder"></div>
+                <div class="menu-image">
+                    <img src="{{ url_for('static', filename='images/croissant .png') }}" alt="Croissant">
+                </div>
                 <h3>Croissant</h3>
-                <p class="menu-price">Add price</p>
+                <p class="menu-price">$2.50</p>
             </div>
 
             <div class="menu-item">
-                <div class="menu-image-placeholder"></div>
+                <div class="menu-image">
+                    <img src="{{ url_for('static', filename='images/chocolate croissant.png') }}" alt="Chocolate Croissant">
+                </div>
                 <h3>Chocolate Croissant</h3>
-                <p class="menu-price">Add price</p>
+                <p class="menu-price">$2.50</p>
             </div>
 
             <div class="menu-item">
-                <div class="menu-image-placeholder"></div>
+                <div class="menu-image">
+                    <img src="{{ url_for('static', filename='images/choc chip cookie.png') }}" alt="Choc Chip Cookie">
+                </div>
                 <h3>Choc Chip Cookie</h3>
-                <p class="menu-price">Add price</p>
+                <p class="menu-price">$2.50</p>
             </div>
 
             <div class="menu-item">
-                <div class="menu-image-placeholder"></div>
+                <div class="menu-image">
+                    <img src="{{ url_for('static', filename='images/banana bread.png') }}" alt="Banana Bread">
+                </div>
                 <h3>Banana Bread</h3>
-                <p class="menu-price">Add price</p>
+                <p class="menu-price">$2.50</p>
             </div>
 
             <div class="menu-item">
-                <div class="menu-image-placeholder"></div>
+                <div class="menu-image">
+                    <img src="{{ url_for('static', filename='images/brownie.png') }}" alt="Brownie">
+                </div>
                 <h3>Brownie</h3>
-                <p class="menu-price">Add price</p>
+                <p class="menu-price">$2.50</p>
             </div>
         </div>
     </div>
