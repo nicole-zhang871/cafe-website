@@ -17,7 +17,7 @@
             <div class="navbar-links">
                 <a href="#home">Home</a>
                 <div class="nav-dropdown">
-                    <a href="#menu" class="menu-link">Menu</a>
+                    <a href="#menu" class="menu-link" aria-haspopup="true">Menu</a>
                     <div class="dropdown-content">
                         <a href="#coffee-matcha">Coffee & Matcha</a>
                         <a href="#smoothies">Smoothies</a>
@@ -33,5 +33,20 @@
     {% include 'home.html' %}
     {% include 'menu.html' %}
     {% include 'contact.html' %}
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <h2>Coffeeholic</h2>
+        <p>A little cup of happiness, every day.</p>
+        <div class="footer-links">
+            <a href="#home">Home</a>
+            <a href="#menu">Menu</a>
+            <a href="#contact">Visit & Connect</a>
+        </div>
+        <p class="copyright">
+            © 2027 Coffeeholic. All rights reserved.
+        </p>
+    </footer>
+
 </body>
 </html>
